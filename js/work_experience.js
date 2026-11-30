@@ -9,7 +9,8 @@
         width: 80,
         height: 80,
         tasks: [
-          "Contributed to research efforts to remove biases from language models.",
+          "Developed a <strong>J-Lens</strong>-targeted <strong>reinforcement learning</strong> algorithm to reduce bias in <strong>large language models (LLMs)</strong>.",
+          "Contributed to LLM-as-a-judge and agent evaluation at BetterHelp, collaborating on design decisions, incorporating code review feedback, and troubleshooting production failures.",
         ]
       },
       {
