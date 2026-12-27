@@ -60,7 +60,7 @@
     { d: "2021-08", t: `${a("VGG-SCNet", "https://ieeexplore.ieee.org/abstract/document/9515947")} brain tumor MRI paper published in <b>IEEE Access</b>.` },
     { d: "2021-04", t: `${a("SFRC beam shear strength ML", "https://www.sciencedirect.com/science/article/abs/pii/S0141029620343443")} paper published in <b>Eng. Structures</b>.` },
     { d: "2021-03", t: `Joined MIST CSE as a <b>Lecturer</b>.` },
-    { d: "2021-02", t: `Graduated with a BSc in CSE from MIST.` },
+    { d: "2021-02", t: `Graduated with a BSc in CSE from Bangladesh University of Professionals (BUP), Dhaka.` },
     { d: "2021-02", t: `${a("Breast cancer feature selection", "https://link.springer.com/chapter/10.1007/978-3-030-68154-8_48")} paper published at ICO 2021.` },
     { d: "2021", t: `Received the Top Downloaded Article Award, Eng. Reports (Wiley).` },
     { d: "2021", t: `CTO for the AFMC Admission Test.` },
@@ -71,7 +71,7 @@
     { d: "2020", t: `UVC-PURGE won the Imperial College London Medical Robotics Challenge.` },
     { d: "2020", t: `3rd Runner-up, IEEE Bangladesh COVID-19 Combatants Competition.` },
     { d: "2020", t: `MIST Blood Bank app won the Tri Robo Cup Creative App Contest.` },
-    { d: "2020", t: `MIST Dean's List of Honor for the third year (2018-2020).` },
+    { d: "2020", t: `Dean's List of Honor for the third year (2018-2020).` },
   ];
 
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

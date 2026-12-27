@@ -43,11 +43,11 @@
       },
       {
         year: "2017-2021",
-        title: "MIST Dean's List Award - Three Consecutive Academic Years"
+        title: "Dean's List Award - Three Consecutive Academic Years"
       },
       {
         year: "2017-2021",
-        title: "MIST Merit Scholarship - Six Academic Semesters"
+        title: "Merit Scholarship - Six Academic Semesters"
       },
       {
         year: "2024",

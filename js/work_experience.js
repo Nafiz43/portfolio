@@ -51,8 +51,6 @@
       {
         title: "Lecturer",
         company: "MIST",
-        companyLink: "https://www.mist.ac.bd/",
-        logo: "img/mist_logo.png",
         date: "March 2021 - August 2023",
         width: 80,
         height: 80,
@@ -65,8 +63,6 @@
       {
         title: "Software Engineer",
         company: "CACR, MIST",
-        companyLink: "https://www.mist.ac.bd/",
-        logo: "img/mist_logo.png",
         date: "July 2022 - August 2023",
         width: 80,
         height: 80,
@@ -109,7 +105,7 @@
       
       experienceItem.innerHTML = `
         <div class="exp-head">
-          <img src="${exp.logo}" alt="" class="exp-logo" loading="lazy" decoding="async" />
+          ${exp.logo ? `<img src="${exp.logo}" alt="" class="exp-logo" loading="lazy" decoding="async" />` : `<span class="exp-logo"></span>`}
           <div class="exp-role">
             <span class="experience-title">${exp.title}</span>
             ${exp.companyLink ? `<a class="experience-company" href="${exp.companyLink}" target="_blank">${exp.company}</a>` : `<span class="experience-company">${exp.company}</span>`}
