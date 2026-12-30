@@ -6,15 +6,15 @@ document.addEventListener("DOMContentLoaded", function () {
     .then(r => r.json())
     .then(articles => {
       // Newest first, grouped by year; "TBD" (under review) sits on top. The JSON is already sorted.
-      const groupOf = a => /^\d{4}$/.test(a.year) ? a.year : "Under Review";
+      const groupOf = a => /^\d{4}$/.test(a.year) ? a.year : "Under Submission or Review";
       // Map keeps insertion order (a plain object would sort the year keys ascending).
       const groups = new Map();
       articles.forEach(a => groups.set(groupOf(a), [...(groups.get(groupOf(a)) || []), a]));
       const item = a => `
             <li>
-              <a class="pub-title" href="${a.link}" target="_blank" rel="noopener">${a.title}</a>${a.award ? ` <span class="pub-award">🏆 ${a.award}</span>` : ""}
+              ${a.link ? `<a class="pub-title" href="${a.link}" target="_blank" rel="noopener">${a.title}</a>` : `<span class="pub-title">${a.title}</span>`}${a.award ? ` <span class="pub-award">🏆 ${a.award}</span>` : ""}
               <div class="pub-authors">${a.authors}</div>
-              ${a.venue ? `<div class="pub-venue">${a.venue}</div>` : ""}
+              ${a.venue ? `<div class="pub-venue">${a.status ? "Under submission to " : ""}${a.venue}</div>` : ""}
               ${a.description ? `<details><summary>Abstract</summary><p>${a.description}</p></details>` : ""}
             </li>`;
       // Selected papers (flagged "selected" in the manual file) on top; the full year-by-year list folds below.
